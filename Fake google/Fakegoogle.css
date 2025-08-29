@@ -1,0 +1,120 @@
+
+/* just the average colour, font, size and position */
+.Google{
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Helvetica, Arial, sans-serif;
+    color: aliceblue;
+    font-size: 40px;
+    position: absolute;
+    left: 500px;
+}
+
+
+
+.searchbox input {
+    width: 500px;               
+    padding: 12px 20px;         
+    border: 1px solid #5e5e5e;  
+    border-radius: 24px;        
+    font-size: 16px;            
+    outline: none;              
+    transition: box-shadow 0.2s ease-in-out;
+    left: 370px;
+    top: 190px;
+    position: absolute;
+    background-color: #686868;
+    color: #ffffff; 
+  }
+  
+
+  .searchbox input:focus {
+    box-shadow: 0 0 6px rgba(0, 0, 0, 0.2);
+  }
+
+
+  /* turn the link into a button*/
+.btn{   
+        background-color: rgb(71, 71, 71);
+        color: rgb(255, 255, 255);
+        border: rgb(72, 72, 72);
+        font-size: 14px;  
+        border-radius: 5px;
+        position: absolute;
+        left: 650px;
+        top: 260px;
+        width: 130px;
+        height: 40px;
+        text-decoration: none;
+        display: inline-flex;       
+        align-items: center;        
+        justify-content: center; 
+}
+
+.btn:hover{
+background-color: #ffffff;
+color: #3a3a3a;
+
+}
+
+/* was lazy to replace margin and padding on divider from this part but it work, let it be like that*/
+#top
+{
+    
+    position: absolute;
+    height: 24px;
+    width: 400px;
+    padding-top: 0px;
+    color:#ffffff;
+    font-size: 15px;
+    letter-spacing: 1px;
+    left: 10px;
+    top: 20px;
+}
+
+#toplinks
+{
+    margin-left: 0px;
+    float:left;
+}
+
+#top a
+{
+    text-decoration: none;
+    color:#ffffff; 
+}
+
+#top a:hover
+{
+    color:#808080;
+}
+
+.divider
+{
+    padding-left: 8px;
+    padding-right: 8px;
+}
+
+#topleft
+{
+    
+    position: absolute;
+    height: 24px;
+    width: 150px;
+    padding-top: 0px;
+    color:#ffffff;
+    font-size: 15px;
+    letter-spacing: 1px;
+    left: 1100px;
+    top: 0px;
+}
+
+#topleft a
+{
+    text-decoration: none;
+    color:#ffffff; 
+}
+
+#topleft a:hover
+{
+    color:#8a8a8a;
+}
